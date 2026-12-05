@@ -1,8 +1,8 @@
 manager_id: "19"
 manager_name: Colin_Berns
 team_name: South_Fork_Farmers
-total_changes: 1
-latest_change_at: "2026-08-29T22:11:10Z"
+total_changes: 3
+latest_change_at: "2026-12-05T09:56:05Z"
 changed_since_last_snapshot: true
 event_history:
     - manager_id: "19"
@@ -15,3 +15,17 @@ event_history:
         - player_id: unknown-2
           name: Unknown
       change_count: 1
+    - manager_id: "19"
+      from_captured_at: "2026-08-29T22:11:10Z"
+      to_captured_at: "2026-12-05T09:56:05Z"
+      added_players:
+        - player_id: maxim-de-cuyper
+          name: Maxim De Cuyper
+        - player_id: pascal-groß
+          name: Pascal Groß
+      removed_players:
+        - player_id: nathan-collins
+          name: Nathan Collins
+        - player_id: ryan-gravenberch
+          name: Ryan Gravenberch
+      change_count: 2
