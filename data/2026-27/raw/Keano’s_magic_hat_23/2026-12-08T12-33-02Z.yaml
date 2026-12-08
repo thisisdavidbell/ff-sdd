@@ -1,0 +1,51 @@
+manager_id: "23"
+manager_name: Pete_Cullen
+team_name: Keano’s_magic_hat
+captured_at: "2026-12-08T12:33:02Z"
+source: guysports
+players:
+    - player_id: jordan-pickford
+      name: Jordan Pickford
+      position: GK
+      team_name: Everton
+    - player_id: gabriel
+      name: Gabriel
+      position: DEF
+      team_name: Arsenal
+    - player_id: kristoffer-ajer
+      name: Kristoffer Ajer
+      position: DEF
+      team_name: Brentford
+    - player_id: maxim-de-cuyper
+      name: Maxim De Cuyper
+      position: DEF
+      team_name: Brighton & Hove Albion
+    - player_id: lewis-hall
+      name: Lewis Hall
+      position: DEF
+      team_name: Newcastle United
+    - player_id: pascal-groß
+      name: Pascal Groß
+      position: MID
+      team_name: Brighton & Hove Albion
+    - player_id: adam-wharton
+      name: Adam Wharton
+      position: MID
+      team_name: Crystal Palace
+    - player_id: bryan-mbeumo
+      name: Bryan Mbeumo
+      position: MID
+      team_name: Manchester United
+    - player_id: bruno-fernandes
+      name: Bruno Fernandes
+      position: MID
+      team_name: Manchester United
+    - player_id: morgan-gibbs-white
+      name: Morgan Gibbs-White
+      position: MID
+      team_name: Nottingham Forest FC
+    - player_id: erling-haaland
+      name: Erling Haaland
+      position: STR
+      team_name: Manchester City
+raw_url: https://www.guysports.co.uk/guysports/publicteamdetail.php?id=23&name=Keano%E2%80%99s+magic+hat&view=public

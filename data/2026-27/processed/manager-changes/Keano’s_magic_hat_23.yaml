@@ -1,5 +1,29 @@
 manager_id: "23"
 manager_name: Pete_Cullen
 team_name: Keano’s_magic_hat
-total_changes: 0
-changed_since_last_snapshot: false
+total_changes: 4
+latest_change_at: "2026-12-08T12:33:02Z"
+changed_since_last_snapshot: true
+event_history:
+    - manager_id: "23"
+      from_captured_at: "2026-08-29T22:11:10Z"
+      to_captured_at: "2026-12-08T12:33:02Z"
+      added_players:
+        - player_id: kristoffer-ajer
+          name: Kristoffer Ajer
+        - player_id: lewis-hall
+          name: Lewis Hall
+        - player_id: maxim-de-cuyper
+          name: Maxim De Cuyper
+        - player_id: pascal-groß
+          name: Pascal Groß
+      removed_players:
+        - player_id: adam-smith
+          name: Adam Smith
+        - player_id: enzo-le-fée
+          name: Enzo Le Fée
+        - player_id: pau-torres
+          name: Pau Torres
+        - player_id: ryan-sessegnon
+          name: Ryan Sessegnon
+      change_count: 4
