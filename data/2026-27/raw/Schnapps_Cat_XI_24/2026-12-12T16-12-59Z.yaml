@@ -1,0 +1,51 @@
+manager_id: "24"
+manager_name: Sally
+team_name: Schnapps_Cat_XI
+captured_at: "2026-12-12T16:12:59Z"
+source: guysports
+players:
+    - player_id: antonín-kinsky
+      name: Antonín Kinsky
+      position: GK
+      team_name: Tottenham Hotspur
+    - player_id: gabriel
+      name: Gabriel
+      position: DEF
+      team_name: Arsenal
+    - player_id: maxim-de-cuyper
+      name: Maxim De Cuyper
+      position: DEF
+      team_name: Brighton & Hove Albion
+    - player_id: ronald-araujo
+      name: Ronald Araujo
+      position: DEF
+      team_name: Liverpool
+    - player_id: josko-gvardiol
+      name: Josko Gvardiol
+      position: DEF
+      team_name: Manchester City
+    - player_id: bruno-guimarães
+      name: Bruno Guimarães
+      position: MID
+      team_name: Arsenal
+    - player_id: regan-slater
+      name: Regan Slater
+      position: MID
+      team_name: Hull City
+    - player_id: florian-wirtz
+      name: Florian Wirtz
+      position: MID
+      team_name: Liverpool
+    - player_id: iliman-ndiaye
+      name: Iliman Ndiaye
+      position: MID
+      team_name: Manchester City
+    - player_id: dominic-calvert-lewin
+      name: Dominic Calvert-Lewin
+      position: STR
+      team_name: Leeds United
+    - player_id: erling-haaland
+      name: Erling Haaland
+      position: STR
+      team_name: Manchester City
+raw_url: https://www.guysports.co.uk/guysports/publicteamdetail.php?id=24&name=Schnapps+Cat+XI&view=public
