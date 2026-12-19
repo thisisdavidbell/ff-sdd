@@ -1,8 +1,8 @@
 manager_id: "27"
 manager_name: George_Cullen
 team_name: Cunha_believe_it?
-total_changes: 1
-latest_change_at: "2026-09-19T05:15:20Z"
+total_changes: 6
+latest_change_at: "2026-12-19T07:10:35Z"
 changed_since_last_snapshot: true
 event_history:
     - manager_id: "27"
@@ -15,3 +15,29 @@ event_history:
         - player_id: issa-diop
           name: Issa Diop
       change_count: 1
+    - manager_id: "27"
+      from_captured_at: "2026-09-19T05:15:20Z"
+      to_captured_at: "2026-12-19T07:10:35Z"
+      added_players:
+        - player_id: james-justin
+          name: James Justin
+        - player_id: kristoffer-ajer
+          name: Kristoffer Ajer
+        - player_id: martin-ødegaard
+          name: Martin Ødegaard
+        - player_id: maxim-de-cuyper
+          name: Maxim De Cuyper
+        - player_id: pascal-groß
+          name: Pascal Groß
+      removed_players:
+        - player_id: bryan-mbeumo
+          name: Bryan Mbeumo
+        - player_id: joe-rodon
+          name: Joe Rodon
+        - player_id: joão-pedro
+          name: João Pedro
+        - player_id: neco-williams
+          name: Neco Williams
+        - player_id: ryan-giles
+          name: Ryan Giles
+      change_count: 5
