@@ -1,8 +1,8 @@
 manager_id: "26"
 manager_name: Les_Fathers
 team_name: Staggered_United
-total_changes: 2
-latest_change_at: "2026-10-31T07:41:05Z"
+total_changes: 3
+latest_change_at: "2026-12-23T07:59:38Z"
 changed_since_last_snapshot: true
 event_history:
     - manager_id: "26"
@@ -24,4 +24,14 @@ event_history:
       removed_players:
         - player_id: joão-pedro
           name: João Pedro
+      change_count: 1
+    - manager_id: "26"
+      from_captured_at: "2026-10-31T07:41:05Z"
+      to_captured_at: "2026-12-23T07:59:38Z"
+      added_players:
+        - player_id: maxim-de-cuyper
+          name: Maxim De Cuyper
+      removed_players:
+        - player_id: jorrel-hato
+          name: Jorrel Hato
       change_count: 1
