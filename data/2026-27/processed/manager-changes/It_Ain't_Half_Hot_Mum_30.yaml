@@ -1,8 +1,8 @@
 manager_id: "30"
 manager_name: Steve_Heath
 team_name: It_Ain't_Half_Hot_Mum
-total_changes: 3
-latest_change_at: "2026-12-21T08:01:50Z"
+total_changes: 4
+latest_change_at: "2026-12-31T08:45:11Z"
 changed_since_last_snapshot: true
 event_history:
     - manager_id: "30"
@@ -34,4 +34,14 @@ event_history:
       removed_players:
         - player_id: christos-tzolis
           name: Christos Tzolis
+      change_count: 1
+    - manager_id: "30"
+      from_captured_at: "2026-12-21T08:01:50Z"
+      to_captured_at: "2026-12-31T08:45:11Z"
+      added_players:
+        - player_id: trai-hume
+          name: Trai Hume
+      removed_players:
+        - player_id: marco-palestra
+          name: Marco Palestra
       change_count: 1
